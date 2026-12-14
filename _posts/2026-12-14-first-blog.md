@@ -1,6 +1,6 @@
 ---
-title: "Hello WOrld"
+title: "Hello World"
 date: 2026-12-14
 ---
 
-THis is my first blog post. _(Just checking how the blog works)_
+This is my first blog post. _(Just checking how the blog works)_
